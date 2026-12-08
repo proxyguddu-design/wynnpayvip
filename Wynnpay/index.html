@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WYNNPAY - Secure Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Background Animated Bubbles -->
+    <div class="bg-bubbles">
+        <li></li><li></li><li></li><li></li><li></li>
+    </div>
+
+    <div class="main-container">
+        <!-- Top Header Section -->
+        <div class="header-card">
+            <div class="logo-glow"></div>
+            <h1 class="brand-name">WYNNPAY</h1>
+            <p class="brand-subtitle">Earn huge commissions</p>
+            
+            <div class="vip-badge">
+                <i class="fa-solid fa-star"></i> VIP Withdrawal & remove risk
+            </div>
+        </div>
+
+        <!-- Form Section -->
+        <div class="form-container">
+            
+            <!-- Step 1: Login Form -->
+            <div id="login-step" class="step active">
+                <h2 class="form-title">Sign in</h2>
+                <p class="form-desc">Enter your account details to continue</p>
+                
+                <form id="login-form">
+                    <div class="input-group">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" placeholder="Enter your account" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" placeholder="Enter password" required>
+                    </div>
+                    
+                    <div class="form-links">
+                        <a href="#">Forgot account ></a>
+                        <a href="#">Forgot password ></a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Login</button>
+                </form>
+            </div>
+
+            <!-- Step 2: PIN Verification -->
+            <div id="pin-step" class="step">
+                <h2 class="form-title">Security Verification</h2>
+                <p class="form-desc">Enter your 6-digit transaction PIN</p>
+                
+                <form id="pin-form">
+                    <div class="input-group">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <input type="text" placeholder="Enter 6-digit PIN" maxlength="6" pattern="\d*" inputmode="numeric" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Confirm PIN</button>
+                </form>
+            </div>
+
+            <!-- Step 3: OTP Verification -->
+            <div id="otp-step" class="step">
+                <h2 class="form-title">OTP Verification</h2>
+                <p class="form-desc">An OTP has been sent to your registered mobile number</p>
+                
+                <div class="timer-box">
+                    <i class="fa-solid fa-clock-rotate-left"></i> Resend OTP in <span id="timer">56</span> seconds
+                </div>
+
+                <form id="otp-form">
+                    <div class="input-group">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <input type="text" class="otp-input" placeholder="Enter 6-digit OTP" maxlength="6" pattern="\d*" inputmode="numeric" required>
+                    </div>
+                    <button type="submit" class="btn btn-success">Verify OTP</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
